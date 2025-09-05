@@ -1,0 +1,1 @@
+Optionnel: placez un cup.glb ici si vous voulez remplacer la tasse générée en 3D.

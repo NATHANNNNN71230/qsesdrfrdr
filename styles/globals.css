@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --terracotta:#CE6A4E;
+  --terracotta-dark:#B4583E;
+  --sand:#E8D5C4;
+  --cream:#FBF7F2;
+  --slate:#2F2F2F;
+  --slate-soft:#444;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--cream); color: var(--slate); }
+
+.font-logo { font-family: 'Great Vibes', cursive; }
+.texture-beans {
+  background-image: radial-gradient(rgba(0,0,0,.03) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
+.soft-shadow { box-shadow: 0 10px 30px rgba(0,0,0,.10); }
+.ticket {
+  clip-path: polygon(0 12px, 12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px));
+}
+.mask-wave-top { clip-path: path('M0,80 C 200,0 400,120 600,60 C 800,0 1000,100 1200,40 L 1200,0 L 0,0 Z'); }
+.mask-wave-bottom { clip-path: path('M0,0 C 200,80 400,-40 600,20 C 800,80 1000,-20 1200,40 L 1200,80 L 0,80 Z'); }
